@@ -1,5 +1,5 @@
 {
-  "name": "amplitude-mcp-server",
+  "name": "@iflow-mcp/amplitude-mcp-server",
   "version": "1.0.2",
   "description": "MCP server for Amplitude analytics integration with AI assistants",
   "type": "module",
